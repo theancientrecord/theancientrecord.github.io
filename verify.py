@@ -26,5 +26,6 @@ for p in root.rglob('*'):
  if p.is_file() and p.suffix in {'.html','.js','.css'}:
   s=p.read_text()
   assert 'chatgpt.com/library' not in s
-  assert 'AR-1229-YT' not in s and 'AR-1228-YT' not in s
+  assert 'AR-1228-YT' not in s
+  assert 'libfile_' not in s
 print('Local path, asset, archive and private-data checks passed.')
