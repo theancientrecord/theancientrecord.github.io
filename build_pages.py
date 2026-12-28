@@ -23,12 +23,13 @@ def home(prefix):
     body=f'''<main id="main"><section class="hero"><div class="wrap"><p class="tagline">Discovering the ancient world. Uncovering its stories.</p><h1>Sources &amp;<br>Acknowledgments</h1><p>Explore the historical texts, archaeological evidence, image attributions and reconstruction disclosures behind The Ancient Record.</p><div class="gold-line"></div></div></section>
 <div class="wrap"><section class="archive" id="archive" aria-labelledby="archive-title"><div class="section-head"><div><h2 id="archive-title">Publication archive</h2><p>Find sources for published stories and authorized advance credit records.</p></div></div>
 <form id="filter" class="filter" role="search"><div class="field"><label for="search">Search titles, production IDs or sources</label><input id="search" name="search" type="search" placeholder="e.g. Bethlehem, AR-1225-YT, Gospel of Luke"></div><div class="field"><label for="platform">Platform</label><select id="platform" name="platform"><option value="all">All platforms</option><option value="youtube">YouTube</option><option value="facebook">Facebook</option><option value="instagram">Instagram</option><option value="tiktok">TikTok</option></select></div></form>
-<p class="result-count" id="result-count" role="status" aria-live="polite">4 records</p>
+<p class="result-count" id="result-count" role="status" aria-live="polite">{len(records)+1} records</p>
 {archive_card(prefix, records[0])}
+{archive_card(prefix, records[1])}
 <article data-record data-platform="youtube" data-search="Christmas nativity Bethlehem Luke 2 USCCB biblical history publication AR-1225-YT">
 <a class="record-card" href="{prefix}credits/2026/AR-1225-YT/index.html"><div class="record-meta"><span class="platform">YouTube</span><time class="date" datetime="2026-12-25">December 25, 2026</time></div><div class="record-title"><h3>{title}</h3><p>AR-1225-YT · Gospel of Luke · Visual reconstruction disclosure</p></div><span class="arrow" aria-hidden="true">→</span></a></article>
-{archive_card(prefix, records[1])}
 {archive_card(prefix, records[2])}
+{archive_card(prefix, records[3])}
 <div id="empty" class="empty" hidden><p>No matching records.</p><button type="button" id="clear">Clear filters</button></div><noscript><p>All available source records are listed above; search requires JavaScript.</p></noscript></section>
 <section class="policy" id="standards" aria-labelledby="standards-title"><h2 id="standards-title">Editorial standards</h2><div><p>We distinguish documented historical evidence from interpretation. When visual reconstructions are used, we identify them as illustrations rather than authenticated depictions.</p><p>Photo and archival credits identify the creator, source, applicable license and changes where relevant. Each third-party work retains its original rights; a reference on this website does not grant additional permission.</p><p>Records are added when publication credits are verified or an advance source record is explicitly authorized. Advance credit records do not mean a video has been published. Corrections and updated credits are preserved in versioned records. To report an issue, please contact The Ancient Record through the original publication’s platform.</p></div></section></div></main>'''
     return shell(prefix,'Sources & Acknowledgments','Historical references, image credits and provenance for The Ancient Record.',body,True)
@@ -66,3 +67,4 @@ for r in records:
     (path/'v1-0').mkdir(parents=True,exist_ok=True)
     (path/'index.html').write_text(new_record('../../../',r),encoding='utf-8')
     (path/'v1-0'/'index.html').write_text(new_record('../../../../',r,True),encoding='utf-8')
+

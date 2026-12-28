@@ -1,6 +1,147 @@
 # Public attribution metadata only: no internal sources or unreleased media.
 records = [
  {
+  "id": "AR-1230-YT-F01",
+  "title": "What Really Happened to the Library of Alexandria?",
+  "platform": "YouTube",
+  "date": "2026-12-28",
+  "label": "Credits available · video not yet published",
+  "summary": "Ancient Alexandria · Odyssey papyrus · ancient textual evidence · reconstruction disclosure",
+  "search": "Alexandria Egypt Library of Alexandria Mouseion Ptolemaic Homer Odyssey papyrus El-Hibeh Grenfell Hunt Plutarch Cassius Dio Strabo Julius Caesar Cleopatra Serapeum Roger Bagnall Dirk Rohmann Iris Fernandez ISAW Met Museum Creative Commons",
+  "intro": "The feature follows the surviving evidence for the Library of Alexandria, from the scholarly community of Ptolemaic Alexandria through competing accounts of fire, the Serapeum and possible gradual decline. A real Odyssey fragment found near El-Hibeh frames the story; it is not evidence of ownership by the Alexandrian library. Neither the precise location of the original library nor the extent and date of its disappearance are securely known.",
+  "sources": [
+    [
+      "Metropolitan Museum of Art — Papyrus fragment of Homer’s Odyssey (09.182.50)",
+      "https://www.metmuseum.org/art/collection/search/248134",
+      "Dated ca. 285–250 BCE. The fragment includes variant lines; it was found near El-Hibeh, not at the library."
+    ],
+    [
+      "Bernard P. Grenfell and Arthur S. Hunt, The Hibeh Papyri, Part I (1906)",
+      "https://archive.org/details/hibehpapyri01egypuoft",
+      "No. 23, pp. 106–108; records the findspot and additional lines in Book XX."
+    ],
+    [
+      "Homer, Odyssey, A. T. Murray, vol. II (1919)",
+      "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=ha101849520",
+      "Book XX, pp. 276–279; Greek and English edition used as a textual comparison, not an ancient manuscript."
+    ],
+    [
+      "Andrew Erskine (1995), Culture and Power in Ptolemaic Egypt: The Museum and Library of Alexandria",
+      "https://doi.org/10.1017/S0017383500025213",
+      "Historical scholarship on the institution and Ptolemaic context."
+    ],
+    [
+      "Aulus Gellius, Attic Nights (Beloe translation, 1795)",
+      "https://archive.org/details/atticnightsofaul02gelliala",
+      "Ancient numerical report, modern citation VII.17; printed as VI.17 in the cited edition, vol. II, pp. 44–45. The reported total is not independently verified."
+    ],
+    [
+      "Plutarch, Life of Caesar 49 (Clough-revised Dryden translation, 1895)",
+      "https://commons.wikimedia.org/wiki/File:Plutarch%27s_lives_-_the_translation_called_Dryden%27s_%28IA_plutarchslivestr04plut%29.pdf",
+      "Vol. IV, p. 307; a later account of the fire and the library."
+    ],
+    [
+      "Cassius Dio, Roman History 42.38.2 (Earnest Cary, 1916)",
+      "https://openlibrary.org/books/OL7036271M/Dio%27s_Roman_history_with_an_English_translation_by_Earnest_Cary_PH.D._on_the_basis_of_the_version_of",
+      "Vol. IV, pp. 174–175; later testimony concerning the fire, books and harbor storehouses. It does not establish the fate of the entire royal collection."
+    ],
+    [
+      "Strabo, Geography 17.1.8 (Hamilton/Falconer, 1857)",
+      "https://commons.wikimedia.org/wiki/File:The_Geography_of_Strabo,_in_Three_Volumes,_Vol._III,_with_a_complete_Index_(IA_dli.granth.106404).pdf",
+      "Vol. III, p. 229; evidence of a surviving Mouseion scholarly community, not the size or continuity of the original book collection."
+    ],
+    [
+      "Ibn al-Qifti, Ta’rikh al-Hukama (Julius Lippert edition, 1903)",
+      "https://archive.org/details/TarikhAlHukama",
+      "Pp. 354–357, Yahya al-Nahwi entry; a late account, not contemporary testimony. The alleged burning following the Arab conquest is generally rejected."
+    ],
+    [
+      "Roger S. Bagnall (2002), Alexandria: Library of Dreams",
+      "https://archive.nyu.edu/handle/2451/28263",
+      "Proceedings of the American Philosophical Society 146, pp. 348–362; gradual neglect and decay as a possible explanation, not a proven single cause."
+    ],
+    [
+      "Dirk Rohmann (2022), The Destruction of the Serapeum of Alexandria, Its Library, and the Immediate Reactions",
+      "https://doi.org/10.1515/klio-2021-0021",
+      "Klio 104, pp. 334–362; scholarly debate about the Serapeum and its associated books."
+    ],
+    [
+      "The Open University — Library of Alexandria",
+      "https://www.open.edu/openlearn/history-the-arts/library-alexandria/content-section-0/?printable=1",
+      "Historical context for the disputed collection size, Caesar’s fire, the Serapeum and the later legend."
+    ]
+  ],
+  "credits": [
+    [
+      "Papyrus fragment of Homer’s Odyssey (09.182.50)",
+      "The Metropolitan Museum of Art",
+      "Public Domain",
+      "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access",
+      "https://www.metmuseum.org/art/collection/search/248134",
+      "Genuine opening and closing evidence, reframed in archival composites. The fragment is not demonstrated to have belonged to the Library of Alexandria."
+    ],
+    [
+      "Ptolemy I tetradrachm (18214372)",
+      "Münzkabinett, Staatliche Museen zu Berlin; photograph Reinhard Saczewski",
+      "Public Domain Mark 1.0",
+      "https://creativecommons.org/publicdomain/mark/1.0/",
+      "https://ikmk.smb.museum/object?id=18214372&lang=en",
+      "Alexander III obverse and Athena reverse; dated ca. 310–305 BCE. Later issue, not an artifact of the city’s actual founding."
+    ],
+    [
+      "Tetradrachm portraying Queen Cleopatra VII (2008.173)",
+      "Art Institute of Chicago",
+      "Public Domain",
+      "https://www.artic.edu/open-access/open-access-images",
+      "https://www.artic.edu/artworks/194522/tetradrachm-coin-portraying-queen-cleopatra-vii",
+      "Later portrait issue, 37–33 BCE; Cleopatra obverse. The reverse depicts Mark Antony, not Caesar."
+    ],
+    [
+      "Denarius portrait of Julius Caesar (1937.158.290)",
+      "American Numismatic Society; photograph Alan Roche",
+      "CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://commons.wikimedia.org/wiki/File:Denarius_portrait_of_Julius_Caesar.jpg",
+      "Genuine 44 BCE portrait issue; digitally cropped and reframed, not evidence of the alliance in 48 BCE."
+    ],
+    [
+      "The Serapeum of Alexandria (X)",
+      "Iris Fernandez / Institute for the Study of the Ancient World (ISAW)",
+      "CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0/",
+      "https://commons.wikimedia.org/wiki/File:The_Serapeum_of_Alexandria_(X).jpg",
+      "Photograph dated March 20, 2009; cropped, resized, digitally reframed and incorporated into archival research-print compositions. Present-day archaeological remains, not a photograph of the destruction in 391 AD."
+    ],
+    [
+      "Silver bust of Serapis (1991.127)",
+      "The Metropolitan Museum of Art",
+      "Public Domain",
+      "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access",
+      "https://www.metmuseum.org/art/collection/search/255985",
+      "Second-century CE object identifying the deity; not claimed to originate from the Alexandrian Serapeum."
+    ],
+    [
+      "Coptic papyrus letter (14.1.504)",
+      "The Metropolitan Museum of Art",
+      "Public Domain",
+      "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access",
+      "https://www.metmuseum.org/art/collection/search/474968",
+      "Seventh-century letter from Thebes; period context, not evidence for the later legend."
+    ],
+    [
+      "Pauly-Wissowa I1 1379 — Map Alexandria (1893)",
+      "Otto Puchstein",
+      "Public domain (historical map)",
+      "https://creativecommons.org/publicdomain/mark/1.0/",
+      "https://commons.wikimedia.org/wiki/File:Pauly-Wissowa_I1_1379-Map-Alexandria.png",
+      "Nineteenth-century scholarly reconstruction, reframed and combined with actual site imagery. It is not an ancient map or proof of the exact library location."
+    ]
+  ],
+  "visual": "Historical printed-edition page excerpts listed above are from public-domain editions (1795–1919) and are presented as published texts, not as ancient originals. Genuine material is cropped and reframed to fit the documentary; it is not deliberately rewritten, repainted or presented as archaeological footage. The findspot map is a modern approximate schematic. Ancient city views, scholarly settings, historical context, paper-and-scroll compositions, the title background and thumbnail are illustrative AI-generated reconstructions or symbolic imagery. Harbor smoke is illustrative context, not a demonstrated view of the original library burning. The thumbnail is symbolic and is not a photograph of the Odyssey fragment. No third-party work is relicensed through the film’s platform license.",
+  "sound": "Narration recorded in the creator’s own voice; the original approved instrumental underscore is retained. No new soundtrack or effects were added in the final branding pass.",
+  "note": "Advance source and attribution record authorized by the creator on December 28, 2026. This does not announce or confirm publication of the video. No direct video URL has been catalogued."
+},
+ {
   "id":"AR-1229-YT","title":"Why Were Petra’s Tombs Carved Into Solid Rock?","platform":"YouTube","date":"2026-12-28","label":"Credits available · video not yet published","summary":"Nabataean archaeology · nine photographic sources · reconstruction disclosure","search":"Petra Jordan Nabataeans Nabateans royal tombs UNESCO Wadeson drainage Dick Osseman Dosseman xorge Alena Belova Exhibo Boris Debic Etan J. Tal Bernard Gagnon Dudva Creative Commons",
   "intro":"Petra’s rock-cut funerary monuments illustrate Nabataean craftsmanship and engineering. Historical context and actual photographs are distinguished from representative AI-generated scenes.",
   "sources":[
@@ -49,3 +190,4 @@ records = [
   "note":"Published December 23, 2026, as reported by the creator. The identifier reflects the original planned production date. A direct Instagram post URL has not yet been catalogued."
  }
 ]
+
