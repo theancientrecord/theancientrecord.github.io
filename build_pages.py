@@ -24,6 +24,7 @@ def home(prefix):
 <div class="wrap"><section class="archive" id="archive" aria-labelledby="archive-title"><div class="section-head"><div><h2 id="archive-title">Publication archive</h2><p>Find sources for published stories and authorized advance credit records.</p></div></div>
 <form id="filter" class="filter" role="search"><div class="field"><label for="search">Search titles, production IDs or sources</label><input id="search" name="search" type="search" placeholder="e.g. Bethlehem, AR-1225-YT, Gospel of Luke"></div><div class="field"><label for="platform">Platform</label><select id="platform" name="platform"><option value="all">All platforms</option><option value="youtube">YouTube</option><option value="facebook">Facebook</option><option value="instagram">Instagram</option><option value="tiktok">TikTok</option></select></div></form>
 <p class="result-count" id="result-count" role="status" aria-live="polite">{len(records)+1} records</p>
+{archive_card(prefix, records[4])}
 {archive_card(prefix, records[0])}
 {archive_card(prefix, records[1])}
 <article data-record data-platform="youtube" data-search="Christmas nativity Bethlehem Luke 2 USCCB biblical history publication AR-1225-YT">
@@ -67,4 +68,3 @@ for r in records:
     (path/'v1-0').mkdir(parents=True,exist_ok=True)
     (path/'index.html').write_text(new_record('../../../',r),encoding='utf-8')
     (path/'v1-0'/'index.html').write_text(new_record('../../../../',r,True),encoding='utf-8')
-

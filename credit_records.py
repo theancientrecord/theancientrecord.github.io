@@ -188,6 +188,53 @@ records = [
   "visual":"Photographs resized; selected figure panels extracted and cropped, including exclusion of the figure marker A on slide 7. The comparative Egyptian pyramid does not depict Göbekli Tepe. The listed source licenses remain applicable to each image.",
   "sound":"Platform audio may accompany the carousel; no particular recording is identified in the public image-credit record.",
   "note":"Published December 23, 2026, as reported by the creator. The identifier reflects the original planned production date. A direct Instagram post URL has not yet been catalogued."
- }
+ },
+{
+  "id": "AR-1231-YT",
+  "title": "This Ancient Egyptian Bowl Was a Clock",
+  "platform": "YouTube",
+  "date": "2026-12-29",
+  "label": "Credits available · video not yet published",
+  "summary": "Karnak water clock · ancient Egyptian timekeeping · historical photograph and technical drawing",
+  "search": "Egypt Karnak water clock clepsydra Amenhotep III Borchardt Hale JE 37525 ancient timekeeping night hours astronomy Egyptian archaeology",
+  "intro": "The Karnak water clock, dated to the reign of Amenhotep III, illustrates how ancient Egyptians could measure the passage of nighttime hours through the changing level of water. Its internal scales account for seasonal variation in the length of the night. The surviving evidence is distinguished from illustrative reconstructions.",
+  "sources": [
+    [
+      "McMaster University, Ancient Egyptian Astronomy — WCO 1: Amenhotep III, Karnak (JE 37525)",
+      "https://aea.physics.mcmaster.ca/index.php/en/database/water-clocks/wco-1-amenhotep-iii-karnak",
+      "Object identification, chronology, design and internal scales."
+    ],
+    [
+      "University College London, Digital Egypt for Universities — Clocks",
+      "https://www.ucl.ac.uk/museums-static/digitalegypt/astro/clocks.html",
+      "Historical context for Egyptian timekeeping and water clocks."
+    ],
+    [
+      "Science Museum Group — Egyptian water clock",
+      "https://collection.sciencemuseumgroup.org.uk/objects/co454/egyptian-water-clock",
+      "Collection record for a plaster cast of the Karnak water clock, not the original artifact."
+    ]
+  ],
+  "credits": [
+    [
+      "Historical photograph of the Karnak water clock, figure 8 in Beyond the Milky Way (1926), p. 14",
+      "Ludwig Borchardt, Die altägyptische Zeitmessung (1920), reproduced by George Ellery Hale",
+      "Public domain in the United States (publication date)",
+      "https://www.copyright.gov/help/faq/faq-duration.html",
+      "https://en.wikisource.org/wiki/Page:Hale_-_Beyond_the_Milky_Way,_1926.pdf/40",
+      "Photograph presented within an illustrative archival setting, proportionally scaled without synthetic alteration of the artifact. Appears in the opening and closing."
+    ],
+    [
+      "Clepsydres-sections-borchardt.jpg (technical sections of the Karnak water clock)",
+      "Ludwig Borchardt, Die altägyptische Zeitmessung (1920)",
+      "Public domain (as documented by Wikimedia Commons)",
+      "https://commons.wikimedia.org/wiki/File:Clepsydres-sections-borchardt.jpg",
+      "https://commons.wikimedia.org/wiki/File:Clepsydres-sections-borchardt.jpg",
+      "Both historical drawings, including interior markings, preserved and proportionally enlarged; no fabricated markings added."
+    ]
+  ],
+  "visual": "The historical photograph and technical drawing are genuine published archival evidence. Nighttime settings, anonymous attendants, vessel demonstrations, illustrative markings, dawn and the cover are original AI-generated historical illustrations. They are not photographs of ancient events, exact measured replicas or independently authenticated archaeological evidence. The demonstrations illustrate the general principle of water-clock operation. Third-party materials retain their applicable rights.",
+  "sound": "Narration recorded in the creator’s own voice; original generated instrumental underscore.",
+  "note": "Advance source and attribution record authorized by the creator on December 29, 2026, for the planned December 31 Short. This does not announce or confirm publication of the video. No direct video URL has been catalogued."
+}
 ]
-
