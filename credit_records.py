@@ -238,3 +238,85 @@ records = [
   "note": "Advance source and attribution record authorized by the creator on December 29, 2026, for the planned December 31 Short. This does not announce or confirm publication of the video. No direct video URL has been catalogued."
 }
 ]
+
+# Authorized advance credits for the January 2027 Short.
+records.append({
+  "id": "AR-0101-YT",
+  "year": "2027",
+  "title": "This Ancient Roman Cup Changes Color—But How?",
+  "platform": "YouTube",
+  "date": "2026-12-30",
+  "label": "Credits available · video not yet published",
+  "summary": "Fourth-century Roman glass · dichroic color · four photographic sources · scientific visualization",
+  "search": "Lycurgus Cup British Museum ancient Roman glass dichroic glass color green red nanotechnology nanoparticles silver gold Barber Freestone Meeks Sax Higgitt Archaeometry 1990 Vassil Marie-Lan Nguyen Chappsnet Creative Commons",
+  "intro": "The fourth-century Roman Lycurgus Cup (British Museum collection, registration 1958,1202.1) appears green in reflected light and ruby red when light is transmitted through the glass. The carved figures depict the myth of King Lycurgus. Research published in February 1990 used analytical transmission electron microscopy to investigate tiny, predominantly silver-and-gold particles in the glass. The scientific mechanism is understood today, but the original circumstances of its discovery by Roman glassmakers are uncertain.",
+  "sources": [
+    [
+      "British Museum — Large Print Guide, Room 2a: Waddesdon Bequest",
+      "https://www.britishmuseum.org/sites/default/files/2021-05/large_print_guide_room_2a_waddesdon.pdf#page=189",
+      "P. 189; collection object 1958,1202.1. Archaeological dating, cage-cup decoration, myth of Lycurgus and the green/red optical effect."
+    ],
+    [
+      "British Museum — The Lycurgus Cup (collection record on Google Arts & Culture)",
+      "https://artsandculture.google.com/asset/the-lycurgus-cup/aQG7BXUoa7xwug",
+      "Museum-supplied object identification and iconographic context. The cup’s exact ancient findspot and workshop are not established."
+    ],
+    [
+      "D. J. Barber and I. C. Freestone (1990), An Investigation of the Origin of the Colour of the Lycurgus Cup by Analytical Transmission Electron Microscopy",
+      "https://doi.org/10.1111/j.1475-4754.1990.tb01079.x",
+      "Archaeometry 32(1), pp. 33–45; published February 1990. Analytical electron microscopy and X-ray analysis underpin the account of predominantly silver–gold particles, which also contain some copper."
+    ],
+    [
+      "Ian Freestone, Nigel Meeks, Margaret Sax and Catherine Higgitt (2007), The Lycurgus Cup – A Roman Nanotechnology",
+      "https://orca.cardiff.ac.uk/id/eprint/13680/",
+      "Gold Bulletin 40(4), pp. 270–277; DOI 10.1007/BF03215599. Figure 1: reflected and transmitted appearance; pp. 272–273: particle composition and typical dimensions; pp. 275–276: manufacturing context and uncertainties. This does not demonstrate that ancient artisans understood nanoparticle physics."
+    ],
+    [
+      "Royal Society of Chemistry — Roman glass and its chemistry",
+      "https://edu.rsc.org/resources/roman-glass-and-its-chemistry/1962.article",
+      "Educational explanation of the color phenomenon. The precise ancient production process is treated cautiously in the specialist research."
+    ],
+    [
+      "Nanotechnology of colour: quantum dots (QDs), photonic crystals (PCs) and plasmonic nanoparticles (2025)",
+      "https://doi.org/10.1515/revic-2024-0043",
+      "Reviews in Inorganic Chemistry, section 4.3; contemporary explanation of light scattering, absorption and transmission in dichroic glass."
+    ]
+  ],
+  "credits": [
+    [
+      "British Museum The Lycurgus Cup 01 15022019 4376.jpg",
+      "Vassil",
+      "CC0 1.0 Universal Public Domain Dedication",
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://commons.wikimedia.org/wiki/File:British_Museum_The_Lycurgus_Cup_01_15022019_4376.jpg",
+      "Opening genuine green appearance. Original photographed cup isolated with a manually traced alpha matte, proportionally resized, composited on an illustrative exhibit setting and digitally reframed."
+    ],
+    [
+      "Lycurgus Cup red BM MME1958.12-2.1.jpg",
+      "Marie-Lan Nguyen (2011)",
+      "CC BY 2.5 Generic",
+      "https://creativecommons.org/licenses/by/2.5/",
+      "https://commons.wikimedia.org/wiki/File:Lycurgus_Cup_red_BM_MME1958.12-2.1.jpg",
+      "Genuine transmitted-light red appearance. Background isolated with a manually traced alpha matte, proportionally resized, composited onto an illustrative exhibit setting and digitally reframed. No artificial recoloring."
+    ],
+    [
+      "British Museum The Lycurgus Cup 03 15022019 4320.jpg",
+      "Vassil",
+      "CC0 1.0 Universal Public Domain Dedication",
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://commons.wikimedia.org/wiki/File:British_Museum_The_Lycurgus_Cup_03_15022019_4320.jpg",
+      "Genuine carved-relief evidence, isolated with a manually traced alpha matte and composited onto an illustrative exhibit setting; resized, digitally reframed and detail-cropped."
+    ],
+    [
+      "Top view of the famed Lycurgus Cup in the British Museum, showing the glass both green and ruby red.jpg",
+      "Chappsnet (2023)",
+      "CC BY 4.0 International",
+      "https://creativecommons.org/licenses/by/4.0/",
+      "https://commons.wikimedia.org/wiki/File:Top_view_of_the_famed_Lycurgus_Cup_in_the_British_Museum%2C_showing_the_glass_both_green_and_ruby_red.jpg",
+      "Genuine overhead view displaying both colors. Background isolated with a manually traced alpha matte, proportionally resized, digitally reframed and composited onto an illustrative exhibit setting."
+    ]
+  ],
+  "visual": "The four photographic cup views retain their original photographed color and form; their original backgrounds have been isolated and replaced by an illustrative museum-style setting, not a photograph of the actual British Museum gallery. The green and red appearances are from separate genuine photographs, not a recorded lighting experiment or simulated color transformation. Roman glassworking, streetscape, workshop, research and optical-laboratory scenes are AI-generated representative illustrations, not archival footage or verified depictions of a particular event, researcher or workshop. The glass matrix, particle, scale and light-path animations are conceptual illustrations, not experimental microscopy; the particle dimensions shown are typical, not a measurement of every particle. The 1990 study card is a bibliographic reference, not a reproduction of an original paper page. Third-party photographs retain their respective license terms; no endorsement or relicensing of the photographs by the video’s platform license is implied.",
+  "sound": "Narration in the creator’s own recorded voice; original AI-generated instrumental underscore, mixed beneath the speech. No third-party music recording identified in the production record.",
+  "note": "Advance public credit record authorized December 30, 2026, reconciled to the approved V1.4 release master for the planned January 1, 2027 Short. This record does not announce or confirm video publication. No direct video URL has been catalogued."
+})
