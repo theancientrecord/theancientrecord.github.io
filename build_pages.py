@@ -18,12 +18,13 @@ def archive_card(prefix, r):
     d = date.fromisoformat(r['date'])
     qualifier = f" · {r['label']}" if r['label'] != 'Published' else ''
     return f'''<article data-record data-platform="{r['platform'].lower()}" data-search="{escape(r['search'],quote=True)}">
-<a class="record-card" href="{prefix}credits/2026/{r['id']}/index.html"><div class="record-meta"><span class="platform">{r['platform']}</span><time class="date" datetime="{r['date']}">{d.strftime('%B %d, %Y')}</time></div><div class="record-title"><h3>{escape(r['title'])}</h3><p>{r['id']} · {escape(r['summary'])}{escape(qualifier)}</p></div><span class="arrow" aria-hidden="true">→</span></a></article>'''
+<a class="record-card" href="{prefix}credits/{r.get('year','2026')}/{r['id']}/index.html"><div class="record-meta"><span class="platform">{r['platform']}</span><time class="date" datetime="{r['date']}">{d.strftime('%B %d, %Y')}</time></div><div class="record-title"><h3>{escape(r['title'])}</h3><p>{r['id']} · {escape(r['summary'])}{escape(qualifier)}</p></div><span class="arrow" aria-hidden="true">→</span></a></article>'''
 def home(prefix):
     body=f'''<main id="main"><section class="hero"><div class="wrap"><p class="tagline">Discovering the ancient world. Uncovering its stories.</p><h1>Sources &amp;<br>Acknowledgments</h1><p>Explore the historical texts, archaeological evidence, image attributions and reconstruction disclosures behind The Ancient Record.</p><div class="gold-line"></div></div></section>
 <div class="wrap"><section class="archive" id="archive" aria-labelledby="archive-title"><div class="section-head"><div><h2 id="archive-title">Publication archive</h2><p>Find sources for published stories and authorized advance credit records.</p></div></div>
 <form id="filter" class="filter" role="search"><div class="field"><label for="search">Search titles, production IDs or sources</label><input id="search" name="search" type="search" placeholder="e.g. Bethlehem, AR-1225-YT, Gospel of Luke"></div><div class="field"><label for="platform">Platform</label><select id="platform" name="platform"><option value="all">All platforms</option><option value="youtube">YouTube</option><option value="facebook">Facebook</option><option value="instagram">Instagram</option><option value="tiktok">TikTok</option></select></div></form>
 <p class="result-count" id="result-count" role="status" aria-live="polite">{len(records)+1} records</p>
+{''.join(archive_card(prefix, r) for r in reversed(records[5:]))}
 {archive_card(prefix, records[4])}
 {archive_card(prefix, records[0])}
 {archive_card(prefix, records[1])}
@@ -64,7 +65,9 @@ def new_record(prefix, r, rev=False):
 (root/'credits/2026/AR-1225-YT/v1-0/index.html').write_text(record('../../../../',True),encoding='utf-8')
 
 for r in records:
-    path=root/'credits'/'2026'/r['id']
+    path=root/'credits'/r.get('year','2026')/r['id']
     (path/'v1-0').mkdir(parents=True,exist_ok=True)
-    (path/'index.html').write_text(new_record('../../../',r),encoding='utf-8')
-    (path/'v1-0'/'index.html').write_text(new_record('../../../../',r,True),encoding='utf-8')
+    if not (path/'index.html').exists():
+        (path/'index.html').write_text(new_record('../../../',r),encoding='utf-8')
+    if not (path/'v1-0'/'index.html').exists():
+        (path/'v1-0'/'index.html').write_text(new_record('../../../../',r,True),encoding='utf-8')
