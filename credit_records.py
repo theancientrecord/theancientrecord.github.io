@@ -320,3 +320,104 @@ records.append({
   "sound": "Narration in the creator’s own recorded voice; original AI-generated instrumental underscore, mixed beneath the speech. No third-party music recording identified in the production record.",
   "note": "Advance public credit record authorized December 30, 2026, reconciled to the approved V1.4 release master for the planned January 1, 2027 Short. This record does not announce or confirm video publication. No direct video URL has been catalogued."
 })
+
+# Authorized advance credits for the January 2, 2027 Short.
+records.append({
+  "id": "AR-0102-YT",
+  "year": "2027",
+  "title": "Why Egypt’s Giant Obelisk Never Left the Quarry",
+  "platform": "YouTube",
+  "date": "2026-12-30",
+  "label": "Credits available · video not yet published",
+  "summary": "Aswan Unfinished Obelisk · ancient Egyptian stoneworking · seven photographic sources · conceptual height animation",
+  "search": "Unfinished Obelisk Aswan Egypt Hatshepsut Karnak granite stoneworking quarry excavation cracks Egyptian Ministry Tourism Antiquities Bibliotheca Alexandrina Museo Egizio Turin Metropolitan Museum w_lemay Tsyganov Sergey Ijanderson977 CC0",
+  "intro": "The Unfinished Obelisk remains in its granite quarry at Aswan. Egypt’s Ministry of Tourism and Antiquities estimates that a completed monument would have been about 42 metres (138 feet) tall and weighed 1,168 metric tonnes; flaws and fissures halted the work. Its association with Hatshepsut is probable rather than established with certainty. The 29.5-metre standing obelisk of Hatshepsut at Karnak is a comparative example, not the source of the claim that a completed Aswan monument would have exceeded other ancient Egyptian obelisks.",
+  "sources": [
+    [
+      "Egyptian Ministry of Tourism and Antiquities — The Unfinished Obelisk",
+      "https://egymonuments.gov.eg/monuments/the-unfinished-obelisk/",
+      "Official monument record: Aswan quarry, conditional estimated dimensions and mass, attribution to Hatshepsut with uncertainty, stone defects and fissures, and conditional height comparison."
+    ],
+    [
+      "Bibliotheca Alexandrina — Digital Library of Inscriptions and Calligraphies: Hatshepsut obelisk",
+      "https://inscriptionslibrary.bibalex.org/presentation/Monument.aspx?INS_ID=13&Lang=en&MON_ID=2893",
+      "Catalogued height of 29.5 metres, granite construction, location at Karnak and New Kingdom attribution."
+    ],
+    [
+      "Museo Egizio Photographic Archive — Aswan, Stone quarry (1914)",
+      "https://archiviofotografico.museoegizio.it/en/archive/aswan/stone-quarry/stone-quarry/?ff=1",
+      "Archival identification, date and photographic context for the opening scene; C01502."
+    ],
+    [
+      "Paul T. Nicholson and Ian Shaw (eds.), Ancient Egyptian Materials and Technology — Cambridge University Press",
+      "https://assets.cambridge.org/97805211/20982/excerpt/9780521120982_excerpt.pdf#page=6",
+      "Stoneworking and quarrying context, including the unfinished monument and its attachment to the rock."
+    ],
+    [
+      "Metropolitan Museum of Art — Seated Statue of Hatshepsut (29.3.2)",
+      "https://www.metmuseum.org/art/collection/search/544450",
+      "Authentic New Kingdom sculptural portrait of Hatshepsut; not evidence of her commissioning this particular obelisk."
+    ]
+  ],
+  "credits": [
+    [
+      "Aswan, Stone quarry, 1914, photo 1 of 3 – Archivio fotografico Museo Egizio, Turin C01502",
+      "Museo Egizio, Turin, Photographic Archive (C01502)",
+      "CC0 1.0 Universal Public Domain Dedication",
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://commons.wikimedia.org/wiki/File:Aswan,_Stone_quarry,_1914,_photo_1_of_3_-_Archivio_fotografico_Museo_Egizio,_Turin_C01502.jpg",
+      "P01 — authentic 1914 black-and-white photograph; reframed and gently animated. The person is a modern-era scale reference, not an ancient quarry worker."
+    ],
+    [
+      "The Unfinished Obelisk, Aswan, AG, EGY (48027110231).jpg",
+      "w_lemay",
+      "CC0 1.0 Universal Public Domain Dedication",
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://commons.wikimedia.org/wiki/File:The_Unfinished_Obelisk,_Aswan,_AG,_EGY_(48027110231).jpg",
+      "P02, P04, P13 — long axis, close view of quarrying traces and closing view; distinct digital crops and smooth reframing."
+    ],
+    [
+      "The Unfinished Obelisk, Aswan, AG, EGY (48027157633).jpg",
+      "w_lemay",
+      "CC0 1.0 Universal Public Domain Dedication",
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://commons.wikimedia.org/wiki/File:The_Unfinished_Obelisk,_Aswan,_AG,_EGY_(48027157633).jpg",
+      "P03, P09 — Aswan quarry context and actual fracture close-up."
+    ],
+    [
+      "The Unfinished Obelisk, Aswan, AG, EGY (48027121136).jpg",
+      "w_lemay",
+      "CC0 1.0 Universal Public Domain Dedication",
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://commons.wikimedia.org/wiki/File:The_Unfinished_Obelisk,_Aswan,_AG,_EGY_(48027121136).jpg",
+      "P06, P11 — horizontal shaft and trench; digitally cropped and reframed."
+    ],
+    [
+      "Karnak Temple Obelisk of Hatshepsut 2014.jpg",
+      "Tsyganov Sergey",
+      "CC0 1.0 Universal Public Domain Dedication",
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://commons.wikimedia.org/wiki/File:Karnak_Temple_Obelisk_of_Hatshepsut_2014.jpg",
+      "P12 — standing Karnak example; digitally reframed."
+    ],
+    [
+      "Unfinished obelisk 01 977.PNG",
+      "Ijanderson977",
+      "Public domain dedication (as stated on the source file page)",
+      "https://commons.wikimedia.org/wiki/File:Unfinished_obelisk_01_977.PNG",
+      "https://commons.wikimedia.org/wiki/File:Unfinished_obelisk_01_977.PNG",
+      "P10 — surviving shaft and surrounding bedrock; cropped and reframed."
+    ],
+    [
+      "Seated Statue of Hatshepsut, accession 29.3.2",
+      "The Metropolitan Museum of Art",
+      "Public Domain / Open Access",
+      "https://www.metmuseum.org/art/collection/search/544450",
+      "https://www.metmuseum.org/art/collection/search/544450",
+      "P05 — authentic sculpture photographed by The Met, cropped and digitally reframed."
+    ]
+  ],
+  "visual": "All seven photographic sources are genuine archival, archaeological-site or museum photographs. Images are proportionally cropped and reframed for the vertical format; modern color photographs receive a restrained saturation adjustment. P07 and P08 are original stylized dimensional graphics, not photographs or an assertion that the Aswan monument was ever erected. Relative heights are shown at a common scale and baseline: approximately 42 m for the hypothetical completed Aswan monument and 29.5 m for the standing Karnak example. The human silhouette represents an illustrative 1.75 m person. Model widths, surfaces and appearance are illustrative rather than measured, and the animation does not reconstruct any actual lifting method. Third-party images retain their applicable rights.",
+  "sound": "Narration in the creator’s own recorded voice; original AI-generated instrumental underscore mixed beneath the speech. No third-party music recording identified in the production record.",
+  "note": "Advance source record authorized December 30, 2026, reconciled to the creator-approved Cinematic Master V1.1 for the planned January 2, 2027 Short. No claim of video publication or scheduled release is made; no direct video URL has been catalogued."
+})
