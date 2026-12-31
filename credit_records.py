@@ -421,3 +421,113 @@ records.append({
   "sound": "Narration in the creator’s own recorded voice; original AI-generated instrumental underscore mixed beneath the speech. The same original score was made more audible in Cinematic Master V1.2 while preserving narration and all visual timing. No additional score or third-party music recording is identified in the production record.",
   "note": "Advance source record authorized December 30, 2026, revised following creator approval of Cinematic Master V1.2. The score mix was adjusted; all historical references, photographs, license terms and conceptual animation disclosures remain unchanged. Intended release: January 2, 2027. No claim of video publication or scheduled release is made; no direct video URL has been catalogued."
 })
+
+
+# AR-0103-FB: attribution entry for the intended January 3, 2027 Facebook reel.
+records.append({
+  "id": "AR-0103-FB",
+  "year": "2027",
+  "title": "The Pool of Siloam",
+  "platform": "Facebook",
+  "date": "2026-12-31",
+  "label": "Credits available · video not yet published",
+  "summary": "Jerusalem · Second Temple archaeology · Gospel of John · eight photographic and historical-art sources",
+  "search": "Pool of Siloam Jerusalem Silwan Ayn Shiloah Birkat el Hamra Gospel John 9 Jesus archaeology Second Temple Ronny Reich Eli Shukron Nahshon Szanton James Tissot Ludwig Preiss Abraham PikiWiki AR-0103-FB",
+  "intro": "In 2004, sewer work in Jerusalem exposed two stone steps. Excavations revealed part of a large stepped pool dating to the late Second Temple period; Ronny Reich and Eli Shukron identified it as the Pool of Siloam. John 9 recounts Jesus directing a man born blind to wash at Siloam, after which the man returned able to see. In a 2023 study, Nahshon Szanton proposed that the larger Birkat el-Ḥamra was Solomon’s Pool and the smaller Silwan Pool was Siloam. This is a competing scholarly interpretation, not a settled replacement identification. The reel distinguishes the two sites and the Gospel narrative from physical archaeological evidence.",
+  "sources": [
+    [
+      "Biblical Archaeology — Siloam Pool",
+      "https://biblical-archaeology.org/en/locations/siloam-pool/",
+      "Research summary: the 2004 sewer work revealed two stone steps; the find was announced in 2005."
+    ],
+    [
+      "Ronny Reich and Eli Shukron (2011), The Pool of Siloam in Jerusalem of the Late Second Temple Period and Its Surroundings",
+      "https://doi.org/10.5325/j.ctv1bxgwc2.17",
+      "Excavators’ report in Unearthing Jerusalem, pp. 241–256; documents the discovery, partial exposure of the large stepped pool and its interpretation."
+    ],
+    [
+      "The New Encyclopedia of Archaeological Excavations in the Holy Land — Jerusalem, section 3: The Pool of Siloam",
+      "https://library.biblicalarchaeology.org/book/the-new-encyclopedia-of-archaeological-excavations-in-the-holy-land/jerusalem/",
+      "Archaeological context, surviving masonry, stepped pool and scope of excavation."
+    ],
+    [
+      "Gospel of John 9:1–7, 13–25",
+      "https://bible.usccb.org/bible/john/9",
+      "Textual basis for the instruction to wash, restoration of sight, and the healed man’s later testimony."
+    ],
+    [
+      "Nahshon Szanton (2023), Ritual Purification and Bathing: The Location and Function of Siloam Pool and Solomon’s Pool in Second Temple Period Jerusalem",
+      "https://publications.iaa.org.il/atiqot/vol113/iss1/3/",
+      "Israel Antiquities Authority, ‘Atiqot 113, article 3. Presents the alternative identification of the large Birkat el-Ḥamra with Solomon’s Pool and the smaller Silwan Pool with Siloam. DOI 10.70967/2948-040X.1031."
+    ]
+  ],
+  "credits": [
+    [
+      "Siloe2.jpg — Pool of Siloam, Jerusalem",
+      "Abraham (September 2005), via Wikimedia Commons",
+      "Public domain dedication (PD-self, as stated on source file page)",
+      "https://commons.wikimedia.org/wiki/File:Siloe2.jpg",
+      "https://commons.wikimedia.org/wiki/File:Siloe2.jpg",
+      "Scene 01 — early photograph of the exposed large-pool steps, taken after the 2004 discovery; it is not a photograph of the sewer work or the exact first two steps. Cropped, resized and gently digitally reframed for the vertical reel; no reconstructed archaeological details."
+    ],
+    [
+      "Siloe5.jpg — Pool of Siloam, Jerusalem",
+      "Abraham (September 2005), via Wikimedia Commons",
+      "Public domain dedication (PD-self, as stated on source file page)",
+      "https://commons.wikimedia.org/wiki/File:Siloe5.jpg",
+      "https://commons.wikimedia.org/wiki/File:Siloe5.jpg",
+      "Scene 02 — closer elevated view of the exposed edge, rock face and excavation. Not the complete original basin. Cropped, resized and gently digitally reframed for the vertical reel; no reconstructed archaeological details."
+    ],
+    [
+      "Siloe3.jpg — Pool of Siloam, Jerusalem",
+      "Abraham (September 2005), via Wikimedia Commons",
+      "Public domain dedication (PD-self, as stated on source file page)",
+      "https://commons.wikimedia.org/wiki/File:Siloe3.jpg",
+      "https://commons.wikimedia.org/wiki/File:Siloe3.jpg",
+      "Scene 03 — a different angle of the large stepped pool identified as Siloam by the excavators. That interpretation is not universally settled. Cropped, resized and gently digitally reframed for the vertical reel; no reconstructed archaeological details."
+    ],
+    [
+      "The Blind Man Washes in the Pool of Siloam — 1899 published illustration, vol. II, p. 236",
+      "James Tissot; Toronto: George N. Morang & Company, 1899; University of Toronto scan via Internet Archive",
+      "Public domain in the United States (1899 published edition; original artwork also public domain)",
+      "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Blind_Man_Washes_in_the_Pool_of_Siloam_(Le_aveugle-n%C3%A9_se_lave_%C3%A0_la_piscine_de_Silo%C3%AB)_-_James_Tissot.jpg",
+      "https://archive.org/details/lifeofoursaviour02tiss/page/n129/mode/1up",
+      "Scene 04 — historical illustration of the washing described in John 9. The public-domain printed plate is an artistic interpretation, not a photograph of the event. Original plate title and public-domain status corroborated by the Brooklyn Museum reproduction; the actual source is the historical publication scan. Cropped, resized and gently digitally reframed for the vertical reel; no reconstructed archaeological details."
+    ],
+    [
+      "The Healed Blind Man Tells His Story to the Jews — 1899 published illustration, vol. II, p. 237",
+      "James Tissot; Toronto: George N. Morang & Company, 1899; University of Toronto scan via Internet Archive",
+      "Public domain in the United States (1899 published edition; original artwork also public domain)",
+      "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Healed_Blind_Man_Tells_His_Story_to_the_Jews_(L%27aveugle-n%C3%A9_gu%C3%A9ri_s%27explique_avec_les_Juifs)_-_James_Tissot.jpg",
+      "https://archive.org/details/lifeofoursaviour02tiss/page/n130/mode/1up",
+      "Scene 05 — historical illustration of the healed man describing his experience later in John 9. Represents the Gospel account, not archaeological proof of the event. Original plate title and public-domain status corroborated by the Brooklyn Museum reproduction; the actual source is the historical publication scan. Cropped, resized and gently digitally reframed for the vertical reel; no reconstructed archaeological details."
+    ],
+    [
+      "Siloe1.jpg — Pool of Siloam, Jerusalem",
+      "Abraham (September 2005), via Wikimedia Commons",
+      "Public domain dedication (PD-self, as stated on source file page)",
+      "https://commons.wikimedia.org/wiki/File:Siloe1.jpg",
+      "https://commons.wikimedia.org/wiki/File:Siloe1.jpg",
+      "Scene 06 — separate elevated view of the disputed large stepped pool, not the smaller Silwan Pool. Cropped, resized and gently digitally reframed for the vertical reel; no reconstructed archaeological details."
+    ],
+    [
+      "PikiWiki Israel 51655 the shiloah pool.jpg — The Shiloah Pool, Jerusalem",
+      "Ludwig Preiss (c. 1920–1925); Israel Internet Association via PikiWiki / Wikimedia Commons",
+      "Public domain release by Israel Internet Association (as stated on source file page)",
+      "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_51655_the_shiloah_pool.jpg",
+      "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_51655_the_shiloah_pool.jpg",
+      "Scene 07 — authentic photograph of the distinct smaller Silwan Pool, with its arch and water in the early twentieth century. The visible fabric is not claimed to be first-century. Cropped, resized and gently digitally reframed for the vertical reel; no reconstructed archaeological details."
+    ],
+    [
+      "Siloe4.jpg — Pool of Siloam, Jerusalem",
+      "Abraham (September 2005), via Wikimedia Commons",
+      "Public domain dedication (PD-self, as stated on source file page)",
+      "https://commons.wikimedia.org/wiki/File:Siloe4.jpg",
+      "https://commons.wikimedia.org/wiki/File:Siloe4.jpg",
+      "Scene 08 — wide contextual view of the excavated large pool and modern city, closing on the surviving archaeological setting. Cropped, resized and gently digitally reframed for the vertical reel; no reconstructed archaeological details."
+    ]
+  ],
+  "visual": "Eight single-image compositions use genuine archaeological-site photographs, an early twentieth-century archival photograph, and two nineteenth-century published illustrations of the Gospel account. The 2005 photographs are not images of the original excavation encounter or of first-century events. The Tissot plates are from The Life of Our Saviour Jesus Christ, vol. II (1899), and are interpretive historical art; no new reenactment or AI-generated visual reconstruction is used. The small-pool photograph is later evidence of the distinct site, not a reconstruction of its ancient appearance. Proportional crops, resizing, gentle digital camera movement and caption overlays were applied; no artificial archaeology was added. Third-party works retain their applicable rights.",
+  "sound": "The approved cinematic master is captions-only, with no narration or music and a silent audio track. Any additional platform soundtrack must be accounted for separately if selected.",
+  "note": "Advance public credit record authorized December 31, 2026 and reconciled to the creator-approved G3 Cinematic Master V1.1 for the intended January 3, 2027 Facebook reel. This record does not announce or confirm the reel’s publication or scheduling. No social video URL has been catalogued."
+})
