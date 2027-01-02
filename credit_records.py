@@ -631,3 +631,331 @@ records.append({
   "sound": "Original generated instrumental music created for this reel using Sound. Gain normalization, gentle head/tail fades and AAC encoding applied. No pre-existing commercial recording was imported. Captions-only storytelling; no spoken narration.",
   "note": "Advance public credit record authorized January 1, 2027 and reconciled against the approved G3 cinematic reel V1.0 and final Facebook cover V1.0 for the intended January 4, 2027 release. This record does not announce or confirm the reel’s publication or scheduling. No Facebook video URL has been catalogued."
 })
+
+# January 5–10, 2027 Facebook advance source records — G4 publication preparation.
+records.append({
+  "id": "AR-0105-FB",
+  "title": "How Rome Moved Water 31 Miles With Only a 40-Foot Drop",
+  "platform": "Facebook",
+  "date": "2027-01-05",
+  "label": "Intended release · Credits available · reel not yet published",
+  "summary": "Nîmes aqueduct · Pont du Gard · gravity, gradient and urban distribution",
+  "search": "AR-0105-FB Nimes Nîmes aqueduct Pont du Gard Uzès Gardon Roman water engineering gravity Castellum divisorium Pierre Blaché Sebastian Heath AWIB ISAW",
+  "intro": "The first-century AD aqueduct served Nîmes, France. The route was approximately 50 km with a total elevation difference of approximately 12.27 m. The 16-inch-per-mile figure is the average net drop across the entire route; individual gradients varied. The Pont du Gard was one crossing, not the whole aqueduct. The surviving Castellum at Nîmes anchors the discussion of water distribution.",
+  "sources": [
+    [
+      "Site du Pont du Gard — English press kit, p. 4",
+      "https://pontdugard.fr/sites/default/files/2025-06/Dossier%20de%20Presse%20Pont%20du%20Gard%20GB.pdf#page=4",
+      "History, source near Uzès, gravity flow, measurements and urban uses."
+    ],
+    [
+      "Pont du Gard World Heritage management plan (2021), pp. 26 and 50",
+      "https://pontdugard.fr/sites/default/files/2023-06/PlanGestionUNESCO.pdf#page=26",
+      "Technical route measurements; the surviving terminal distribution basin is discussed on p. 50."
+    ],
+    [
+      "UNESCO World Heritage Centre — Pont du Gard (Roman Aqueduct)",
+      "https://whc.unesco.org/en/list/344/",
+      "Detailed property description: route, date and river crossing."
+    ],
+    [
+      "Nîmes Tourism — Le Castellum",
+      "https://nimes-tourisme.com/en/explorer/nimes/monuments-et-sites/le-castellum/",
+      "Surviving terminal distribution basin."
+    ],
+    [
+      "Site du Pont du Gard — educational route guide, p. 12",
+      "https://pontdugard.fr/sites/default/files/2023-05/parcoursbd.pdf#page=12",
+      "Variable descent and terrain-following route."
+    ],
+    [
+      "Site du Pont du Gard — water-distribution educational guide, p. 16",
+      "https://pontdugard.fr/sites/default/files/2023-05/parcours_de_leau.pdf#page=16",
+      "Nîmes and the Castellum."
+    ],
+    [
+      "Site du Pont du Gard — official monument overview",
+      "https://pontdugard.fr/en/discover/monument",
+      "Aqueduct function and water supply, including affluent homes."
+    ]
+  ],
+  "visual": "Genuine documentary photographs are distinct from the original route trace, exaggerated conceptual gravity profile, arithmetic graphics and distribution schematic. Diagrams are explanatory, not surveyed routes, measured profiles or city plans. The cover uses the genuine bridge photograph, not a fictional reconstruction. Rights remain with the respective creators.",
+  "sound": "Original generated instrumental score, created for the reel using Sound; gain normalization, gentle fades and AAC encoding. No pre-existing commercial recording was imported. Captions-only storytelling, no spoken narration. Original compressed soundtrack retained in locked G3 V1.1.",
+  "note": "Advance public credit record authorized January 1, 2027 and reconciled against the approved G3 cinematic reel V1.1 and Facebook cover V1.0 for the intended 2027-01-05 release. This record does not announce or confirm publication or scheduling. No Facebook post URL has been catalogued.",
+  "year": "2027",
+  "credits": [
+    [
+      "Pont Du Gard Nimes Arles Ales Viaduct Aqueduct.jpg",
+      "Pixabay contributor 2990108",
+      "CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://commons.wikimedia.org/wiki/File:Pont_Du_Gard_Nimes_Arles_Ales_Viaduct_Aqueduct.jpg",
+      "Scenes 01 and 04 and Facebook cover — genuine Pont du Gard photograph, proportionate crop/reframe/resizing and cover typography; no content replacement."
+    ],
+    [
+      "Pont du Gard, France.jpg",
+      "Pierre Blaché",
+      "CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://commons.wikimedia.org/wiki/File:Pont_du_Gard,_France.jpg",
+      "Scenes 02 and 05 — proportionate panorama crop and reframing, with original conceptual route and arithmetic graphics."
+    ],
+    [
+      "The Castellum Divisorium of the Nimes Aqueduct (I) (7644908830).jpg",
+      "Sebastian Heath / AWIB–ISAW",
+      "CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0/",
+      "https://commons.wikimedia.org/wiki/File:The_Castellum_Divisorium_of_the_Nimes_Aqueduct_(I)_(7644908830).jpg",
+      "Scenes 06 and 07 — proportionate crop/reframe of surviving distribution basin; independently drawn branch paths illustrate water distribution."
+    ]
+  ]
+})
+
+records.append({
+  "id": "AR-0106-FB",
+  "title": "A 2,700-Year-Old Stone Record of an Assyrian Siege",
+  "platform": "Facebook",
+  "date": "2027-01-06",
+  "label": "Intended release · Credits available · photo not yet published",
+  "summary": "Assyrian relief · Nineveh · royal depiction of warfare",
+  "search": "AR-0106-FB Assyrian Nineveh siege relief gypsum Sennacherib Southwest Palace Metropolitan Museum Art 32.143.15 322622",
+  "intro": "The Metropolitan Museum of Art dates this gypsum relief fragment to 704–681 BCE and identifies the Southwest Palace at Nineveh, built by Sennacherib. The composition represents a fortified city during a siege, but the city is not securely identified. The relief preserves a royal artistic representation rather than an impartial record of events.",
+  "sources": [
+    [
+      "The Metropolitan Museum of Art — Relief fragment: siege of a city by Assyrian troops (32.143.15)",
+      "https://www.metmuseum.org/art/collection/search/322622",
+      "Object, material, creation date, provenance and composition."
+    ],
+    [
+      "The Metropolitan Museum of Art — Image Resources",
+      "https://www.metmuseum.org/policies/image-resources",
+      "Museum Open Access guidance for public-domain images."
+    ]
+  ],
+  "visual": "The archival composition uses the complete authentic Met photograph within the standard 4:5 presentation. The original photograph remains unaltered; title, date, identification and footer are separate layout elements. No imagined city or event reconstruction. Rights remain with the respective creators.",
+  "sound": "Static archival photo; no soundtrack or narration.",
+  "note": "Advance public credit record authorized January 1, 2027 and reconciled against the preserved G3 archival photo V1.0 for the intended 2027-01-06 release. This record does not announce or confirm publication or scheduling. No Facebook post URL has been catalogued.",
+  "year": "2027",
+  "credits": [
+    [
+      "Relief fragment: siege of a city by Assyrian troops",
+      "The Metropolitan Museum of Art, Gift of John D. Rockefeller Jr., 1932",
+      "CC0 1.0 (public domain)",
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.metmuseum.org/art/collection/search/322622",
+      "Complete photograph including original background, proportionately placed in the standard 4:5 From the Ancient Record presentation. No crop, retouching, synthesized detail or added interpretation within the evidence image."
+    ]
+  ]
+})
+
+records.append({
+  "id": "AR-0107-FB",
+  "title": "How Egypt Made a Blue That Reveals Itself in Infrared",
+  "platform": "Facebook",
+  "date": "2027-01-07",
+  "label": "Intended release · Credits available · reel not yet published",
+  "summary": "Egyptian blue · ancient materials science · visible-induced near-infrared luminescence",
+  "search": "AR-0107-FB Egyptian blue cuprorivaite Amenhotep I statue pigment infrared VIL Nicola 2024 Museo Egizio calcium copper silicate science",
+  "intro": "Egyptian blue is a manufactured material containing calcium copper silicate. Its characteristic visible-light-induced near-infrared emission can be detected with suitable instruments, even when traces are difficult to see in visible light. Nicola and colleagues documented previously unnoticed traces on the skirt of a cult statue of Amenhotep I. Published evidence is presented in its original imaging modalities; no claim is made about the complete original painted scheme.",
+  "sources": [
+    [
+      "Metropolitan Museum of Art — Paint Like an Egyptian",
+      "https://www.metmuseum.org/perspectives/paint-like-an-egyptian",
+      "Material composition and manufacture."
+    ],
+    [
+      "Nicola et al. (2024), Real-time identification and visualization of Egyptian blue using modified night vision goggles, Rendiconti Lincei 35, 495–512",
+      "https://doi.org/10.1007/s12210-024-01245-w",
+      "Visible-induced near-infrared emission, instrumentation and the documented pigment case study."
+    ]
+  ],
+  "visual": "Original explanatory 3D models depict illustrative material samples and pigment, not ancient specimens or microscopy; path graphics explain a schematic reaction and detector response. All real scientific panels retain their original captured imaging modalities, including the source identifiers. The cover presents original Figure 3 A and C side by side, separately labeled; no alteration of the scientific evidence. Rights remain with the respective creators.",
+  "sound": "Original generated instrumental score, created for the reel using Sound; gain normalization, gentle fades and AAC encoding. No pre-existing commercial recording was imported. Captions-only storytelling, no spoken narration. Original compressed soundtrack retained in locked G3 V1.1.",
+  "note": "Advance public credit record authorized January 1, 2027 and reconciled against the approved G3 cinematic reel V1.1 and Facebook cover V1.0 for the intended 2027-01-07 release. This record does not announce or confirm publication or scheduling. No Facebook post URL has been catalogued.",
+  "year": "2027",
+  "credits": [
+    [
+      "Figure 3: Head of the cult statue of Amenhotep I (ME—C.1372). MNVG visible image (A), MNVG NIR image (B), VIL image (C), and VIL false color image (D)",
+      "Nicola et al. (2024), Rendiconti Lincei. Scienze Fisiche e Naturali",
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/",
+      "https://link.springer.com/article/10.1007/s12210-024-01245-w/figures/3",
+      "Scenes 01 and Facebook cover — original visible panel A and VIL panel C of the same statue head, cropped from the published figure and separately placed/labeled at native scale. No simulated intermediate image, invented glow or false-color substitution."
+    ],
+    [
+      "Figure 1: Night vision goggles (A) with highlighted modifications on the left and right oculars",
+      "Nicola et al. (2024), Rendiconti Lincei. Scienze Fisiche e Naturali",
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/",
+      "https://link.springer.com/article/10.1007/s12210-024-01245-w/figures/1",
+      "Scene 05 — original instrument panel, proportionate crop and label; no image manipulation beyond layout."
+    ],
+    [
+      "Figure 5A: cosmetic spoon with floral decoration (ME—C. 6442). Visible image (A). MNVG visible image (B) and MNVG NIR image (C)",
+      "Nicola et al. (2024), Rendiconti Lincei. Scienze Fisiche e Naturali",
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/",
+      "https://link.springer.com/article/10.1007/s12210-024-01245-w/figures/5",
+      "Scene 05 — original cosmetic spoon visible and near-infrared comparison panels, proportionately cropped and labeled; no simulated emission."
+    ],
+    [
+      "Figure 4: The cult statue of Amenhotep I (ME—C.1372). Visible image with detail area highlighted in red (A). MNVG visible image of the detail (B), MNVG NIR image (C) (color figure online)",
+      "Nicola et al. (2024), Rendiconti Lincei. Scienze Fisiche e Naturali",
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/",
+      "https://link.springer.com/article/10.1007/s12210-024-01245-w/figures/4",
+      "Scenes 06 and 07 — actual statue and genuine published visible/near-infrared skirt detail panels, cropped/labeled and compared at native scale. No invented pigment reconstruction."
+    ],
+    [
+      "Original AR conceptual illustrations and graphics",
+      "The Ancient Record",
+      "Original project-created material",
+      "",
+      "",
+      "Original explanatory 3D models depict illustrative material samples and pigment, not ancient specimens or microscopy; path graphics explain a schematic reaction and detector response."
+    ]
+  ]
+})
+
+records.append({
+  "id": "AR-0108-FB",
+  "title": "Someone Filed This Complaint Nearly 4,000 Years Ago",
+  "platform": "Facebook",
+  "date": "2027-01-08",
+  "label": "Intended release · Credits available · reel not yet published",
+  "summary": "Ur · Nanni and Ea-nasir · surviving Old Babylonian clay letter",
+  "search": "AR-0108-FB Ea nasir Ea-nasir Nanni copper complaint Old Babylonian Ur UET 5 81 BM 131236 P414985 Joel Bellviure Matson",
+  "intro": "The clay letter UET 5, 81 (BM 131236; CDLI P414985) from Ur dates to the Old Babylonian period, approximately 1750 BCE. Nanni complains to the merchant Ea-nasir about allegedly inferior copper and the treatment of his representatives. These are allegations in a surviving letter, not a verified judgment or evidence of what happened next.",
+  "sources": [
+    [
+      "Cuneiform Digital Library Initiative — P414985 (UET 5, 81 / BM 131236)",
+      "https://cdli.earth/artifacts/414985",
+      "Object identity and Ur provenance."
+    ],
+    [
+      "Garfinkle and Richardson (2025), Community and State Violence in Middle Bronze Age Mesopotamia, JESHO 68, pp. 175–176",
+      "https://brill.com/view/journals/jesh/68/1-2/article-p161_6.pdf#page=15",
+      "Scholarly translation and discussion of the letter."
+    ],
+    [
+      "UCL Discovery — Ea-nasir study, accepted manuscript",
+      "https://discovery.ucl.ac.uk/id/eprint/10220181/1/Ea%20Nasir%20JCA%20accepted.pdf#page=4",
+      "Chronology and context of the correspondence."
+    ]
+  ],
+  "visual": "Generic original 3D copper and tray models illustrate Nanni’s allegations and the choice described in the letter. These are not authentic ingots, scientific samples, reenactments or evidence of copper quality. The cover uses the genuine tablet photograph. Rights remain with the respective creators.",
+  "sound": "Original generated instrumental score, created for the reel using Sound; gain normalization, gentle fades and AAC encoding. No pre-existing commercial recording was imported. Captions-only storytelling, no spoken narration. Original compressed soundtrack retained in locked G3 V1.1.",
+  "note": "Advance public credit record authorized January 1, 2027 and reconciled against the approved G3 cinematic reel V1.1 and Facebook cover V1.0 for the intended 2027-01-08 release. This record does not announce or confirm publication or scheduling. No Facebook post URL has been catalogued.",
+  "year": "2027",
+  "credits": [
+    [
+      "Complaint tablet to Ea-Nasir, 2023.jpg",
+      "Joel Bellviure",
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/",
+      "https://commons.wikimedia.org/wiki/File:Complaint_tablet_to_Ea-Nasir%2C_2023.jpg",
+      "Scenes 01, 03 and 07 and Facebook cover — proportionate crops of the actual complaint tablet in its display case; typographic overlays separate. No invented inscription or reconstruction."
+    ],
+    [
+      "Iraq, Ziggurat, Ur LOC matpc.13224.jpg",
+      "G. Eric and Edith Matson Photograph Collection, Library of Congress",
+      "Public domain / no known restrictions",
+      "https://www.loc.gov/pictures/collection/matpc/",
+      "https://commons.wikimedia.org/wiki/File:Iraq%2C_Ziggurat%2C_Ur_LOC_matpc.13224.jpg",
+      "Scene 02 — historical photograph of Ur ziggurat (1932), proportionate framing; site context only, not the excavation of the complaint tablet."
+    ],
+    [
+      "Original AR conceptual illustrations and graphics",
+      "The Ancient Record",
+      "Original project-created material",
+      "",
+      "",
+      "Generic original 3D copper and tray models illustrate Nanni’s allegations and the choice described in the letter."
+    ]
+  ]
+})
+
+records.append({
+  "id": "AR-0109-FB",
+  "title": "A Rival King’s Account of Ancient Israel, Carved in Stone",
+  "platform": "Facebook",
+  "date": "2027-01-09",
+  "label": "Intended release · Credits available · photo not yet published",
+  "summary": "Mesha Stele · Moab · neighboring king’s account of ancient Israel",
+  "search": "AR-0109-FB Mesha Stele Moabite Stone basalt Diban Dhiban Moab Israel Louvre AO 5066 Tangopaso inscription",
+  "intro": "The Louvre records AO 5066 as a ninth-century BCE basalt stele found at Diban. Mesha commemorated what he claimed as the recovery of Moabite territories from Israel. The object survives in fragments reassembled with areas filled in. The text is a royal account, not independent confirmation of every event or a claim about disputed readings.",
+  "sources": [
+    [
+      "Louvre — Stèle de Mésha (AO 5066)",
+      "https://collections.louvre.fr/en/ark:/53355/cl010120339",
+      "Object identity, material, date, findspot, conservation and historical context."
+    ]
+  ],
+  "visual": "The archival composition retains the complete actual stele photograph including its reconstructed areas. No artificial inscription or disputed translation is presented. Title, object identity and footer are separate layout elements. Rights remain with the respective creators.",
+  "sound": "Static archival photo; no soundtrack or narration.",
+  "note": "Advance public credit record authorized January 1, 2027 and reconciled against the preserved G3 archival photo V1.0 for the intended 2027-01-09 release. This record does not announce or confirm publication or scheduling. No Facebook post URL has been catalogued.",
+  "year": "2027",
+  "credits": [
+    [
+      "Mesha stele (Louvre, AO 5066).jpg",
+      "Tangopaso",
+      "Public domain (author dedication)",
+      "https://commons.wikimedia.org/wiki/File:Mesha_stele_(Louvre,_AO_5066).jpg",
+      "https://commons.wikimedia.org/wiki/File:Mesha_stele_(Louvre,_AO_5066).jpg",
+      "Complete photograph proportionately contained within standard 4:5 archival presentation. No crop, restoration, digital strengthening of inscription or retouching. The public-domain author dedication is recorded on the source page."
+    ]
+  ]
+})
+
+records.append({
+  "id": "AR-0110-FB",
+  "title": "What Was Hidden Beneath Roman Roads?",
+  "platform": "Facebook",
+  "date": "2027-01-10",
+  "label": "Intended release · Credits available · reel not yet published",
+  "summary": "Roman roads · agger, stone and gravel · drainage and regional variation",
+  "search": "AR-0110-FB Roman Britain Vaison-la-Romaine Delamere Forest Catterick Dere Street agger Roman road drainage gravel English Heritage maarjaara TR Cobley",
+  "intro": "Roman-British roads often incorporated a raised bank (agger) with locally available stone or gravel and, in some cases, drainage ditches. A documented portion of Dere Street near Catterick was simpler, with gravel laid on a shallow bank. No single road-building design is asserted. The real surviving Roman street in France and historic Delamere photograph provide context; the separate illustrative models are not surveys of those sites or Catterick.",
+  "sources": [
+    [
+      "English Heritage — Roman roads",
+      "https://www.english-heritage.org.uk/learn/story-of-england/romans/roman-roads/",
+      "Raised banks, material choices, drainage and the simpler excavated Dere Street section near Catterick."
+    ],
+    [
+      "English Heritage — How to spot a Roman road",
+      "https://www.english-heritage.org.uk/visit/inspire-me/blog/blog-posts/how-to-spot-a-roman-road",
+      "Surviving physical features and varied road construction."
+    ]
+  ],
+  "visual": "Original representative 3D geometry and illustrative motion show raised bank, core, surface, drainage and a simpler shallow section. The models demonstrate possible construction principles and local variation, not archaeological surveys, reconstructions of a particular preserved street, or universal specifications. The cover distinctly labels the surviving street and illustrative cutaway. Rights remain with the respective creators.",
+  "sound": "Original generated instrumental score, created for the reel using Sound; gain normalization, gentle fades and AAC encoding. No pre-existing commercial recording was imported. Captions-only storytelling, no spoken narration. Original compressed soundtrack retained in locked G3 V1.1.",
+  "note": "Advance public credit record authorized January 1, 2027 and reconciled against the approved G3 cinematic reel V1.1 and Facebook cover V1.0 for the intended 2027-01-10 release. This record does not announce or confirm publication or scheduling. No Facebook post URL has been catalogued.",
+  "year": "2027",
+  "credits": [
+    [
+      "Roman road.jpg",
+      "maarjaara",
+      "CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0/",
+      "https://commons.wikimedia.org/wiki/File:Roman_road.jpg",
+      "Scene 01 and Facebook cover — modern photograph of the surviving street in Vaison-la-Romaine, France; proportionate crop/reframe. Not Catterick or a British site; the separate explanatory cutaway is not derived from this street."
+    ],
+    [
+      "Roman Road, Delamere Forest, c.1885.jpg",
+      "Mr TR Cobley",
+      "Public domain",
+      "https://creativecommons.org/publicdomain/mark/1.0/",
+      "https://commons.wikimedia.org/wiki/File:Roman_Road%2C_Delamere_Forest%2C_c.1885.jpg",
+      "Scene 02 — historic photograph of Roman Road, Delamere Forest, c. 1885, viewed for British context; proportionate framing and crop. It is not a Catterick excavation or survey source."
+    ],
+    [
+      "Original AR conceptual illustrations and graphics",
+      "The Ancient Record",
+      "Original project-created material",
+      "",
+      "",
+      "Original representative 3D geometry and illustrative motion show raised bank, core, surface, drainage and a simpler shallow section."
+    ]
+  ]
+})
