@@ -750,6 +750,9 @@ records.append({
 
 records.append({
   "id": "AR-0107-FB",
+  # Current public HTML is the authoritative version; both permanent HTML revisions are preserved.
+  "source_record_revision": "1.1",
+  "previous_source_record_revision": "1.0",
   "title": "How Egypt Made a Blue That Reveals Itself in Infrared",
   "platform": "Facebook",
   "date": "2027-01-07",
@@ -769,9 +772,9 @@ records.append({
       "Visible-induced near-infrared emission, instrumentation and the documented pigment case study."
     ]
   ],
-  "visual": "Original explanatory 3D models depict illustrative material samples and pigment, not ancient specimens or microscopy; path graphics explain a schematic reaction and detector response. All real scientific panels retain their original captured imaging modalities, including the source identifiers. The cover presents original Figure 3 A and C side by side, separately labeled; no alteration of the scientific evidence. Rights remain with the respective creators.",
-  "sound": "Original generated instrumental score, created for the reel using Sound; gain normalization, gentle fades and AAC encoding. No pre-existing commercial recording was imported. Captions-only storytelling, no spoken narration. Original compressed soundtrack retained in locked G3 V1.1.",
-  "note": "Advance public credit record authorized January 1, 2027 and reconciled against the approved G3 cinematic reel V1.1 and Facebook cover V1.0 for the intended 2027-01-07 release. This record does not announce or confirm publication or scheduling. No Facebook post URL has been catalogued.",
+  "visual": "Original static ingredient and chemical diagrams and illustrative material models explain pigment manufacture; sequential detector paths explain schematic response. These are conceptual illustrations, not measured ancient specimens, microscopy or simulated actual radiation. All real scientific panels retain their original captured imaging modalities, including the source identifiers. The cover presents original Figure 3 A and C side by side, separately labeled; no alteration of the scientific evidence. Rights remain with the respective creators.",
+  "sound": "Original generated instrumental score, created for the reel using Sound; gain normalization, gentle fades and AAC encoding. No pre-existing commercial recording was imported. Captions-only storytelling, no spoken narration. Original compressed soundtrack retained unchanged in locked G3 V1.2.",
+  "note": "The original advance credit record authorized January 1, 2027 was reconciled to the approved G3 cinematic reel V1.2 on January 2, 2027; Facebook cover V1.0 and original source credits unchanged. Intended release 2027-01-07; no publication or scheduling confirmed. No Facebook post URL catalogued.",
   "year": "2027",
   "credits": [
     [
@@ -780,7 +783,7 @@ records.append({
       "CC BY 4.0",
       "https://creativecommons.org/licenses/by/4.0/",
       "https://link.springer.com/article/10.1007/s12210-024-01245-w/figures/3",
-      "Scenes 01 and Facebook cover — original visible panel A and VIL panel C of the same statue head, cropped from the published figure and separately placed/labeled at native scale. No simulated intermediate image, invented glow or false-color substitution."
+      "Scene 01 and Facebook cover — original visible panel A and VIL panel C of the same statue head, cropped from the published figure and separately placed/labeled at native scale; the authentic comparative panels are held side by side in the revised reel. No simulated intermediate image, invented glow or false-color substitution."
     ],
     [
       "Figure 1: Night vision goggles (A) with highlighted modifications on the left and right oculars",
@@ -788,7 +791,7 @@ records.append({
       "CC BY 4.0",
       "https://creativecommons.org/licenses/by/4.0/",
       "https://link.springer.com/article/10.1007/s12210-024-01245-w/figures/1",
-      "Scene 05 — original instrument panel, proportionate crop and label; no image manipulation beyond layout."
+      "Scene 05 — original instrument panel held for inspection, proportionate crop and label; no image manipulation beyond layout."
     ],
     [
       "Figure 5A: cosmetic spoon with floral decoration (ME—C. 6442). Visible image (A). MNVG visible image (B) and MNVG NIR image (C)",
@@ -796,7 +799,7 @@ records.append({
       "CC BY 4.0",
       "https://creativecommons.org/licenses/by/4.0/",
       "https://link.springer.com/article/10.1007/s12210-024-01245-w/figures/5",
-      "Scene 05 — original cosmetic spoon visible and near-infrared comparison panels, proportionately cropped and labeled; no simulated emission."
+      "Scene 05 — original cosmetic spoon visible and near-infrared comparison panels held for inspection, proportionately cropped and labeled; no simulated emission."
     ],
     [
       "Figure 4: The cult statue of Amenhotep I (ME—C.1372). Visible image with detail area highlighted in red (A). MNVG visible image of the detail (B), MNVG NIR image (C) (color figure online)",
@@ -804,7 +807,7 @@ records.append({
       "CC BY 4.0",
       "https://creativecommons.org/licenses/by/4.0/",
       "https://link.springer.com/article/10.1007/s12210-024-01245-w/figures/4",
-      "Scenes 06 and 07 — actual statue and genuine published visible/near-infrared skirt detail panels, cropped/labeled and compared at native scale. No invented pigment reconstruction."
+      "Scene 06 — actual whole statue and genuine near-infrared skirt detail held for inspection. Scene 07 — original Figure 4 B/C visible and near-infrared detail views held side by side, cropped/labeled and compared at native scale. No invented pigment reconstruction."
     ],
     [
       "Original AR conceptual illustrations and graphics",
@@ -812,7 +815,7 @@ records.append({
       "Original project-created material",
       "",
       "",
-      "Original explanatory 3D models depict illustrative material samples and pigment, not ancient specimens or microscopy; path graphics explain a schematic reaction and detector response."
+      "Original static ingredient and chemical diagrams and illustrative material models explain pigment manufacture; sequential detector paths explain schematic response. These are conceptual illustrations, not measured ancient specimens, microscopy or simulated actual radiation."
     ]
   ]
 })
@@ -909,6 +912,9 @@ records.append({
 
 records.append({
   "id": "AR-0110-FB",
+  # Current public HTML is the authoritative version; both permanent HTML revisions are preserved.
+  "source_record_revision": "1.1",
+  "previous_source_record_revision": "1.0",
   "title": "What Was Hidden Beneath Roman Roads?",
   "platform": "Facebook",
   "date": "2027-01-10",
@@ -928,9 +934,9 @@ records.append({
       "Surviving physical features and varied road construction."
     ]
   ],
-  "visual": "Original representative 3D geometry and illustrative motion show raised bank, core, surface, drainage and a simpler shallow section. The models demonstrate possible construction principles and local variation, not archaeological surveys, reconstructions of a particular preserved street, or universal specifications. The cover distinctly labels the surviving street and illustrative cutaway. Rights remain with the respective creators.",
-  "sound": "Original generated instrumental score, created for the reel using Sound; gain normalization, gentle fades and AAC encoding. No pre-existing commercial recording was imported. Captions-only storytelling, no spoken narration. Original compressed soundtrack retained in locked G3 V1.1.",
-  "note": "Advance public credit record authorized January 1, 2027 and reconciled against the approved G3 cinematic reel V1.1 and Facebook cover V1.0 for the intended 2027-01-10 release. This record does not announce or confirm publication or scheduling. No Facebook post URL has been catalogued.",
+  "visual": "Original representative 3D geometry is held for the core and shallow-bank scenes; a single simplified settling motion and a separate single drainage path illustrate possible construction principles. The final comparison is conceptual and is not a universal road-building specification. The models demonstrate possible construction principles and local variation, not archaeological surveys, reconstructions of a particular preserved street, or universal specifications. The cover distinctly labels the surviving street and illustrative cutaway. Rights remain with the respective creators.",
+  "sound": "Original generated instrumental score, created for the reel using Sound; gain normalization, gentle fades and AAC encoding. No pre-existing commercial recording was imported. Captions-only storytelling, no spoken narration. Original compressed soundtrack retained unchanged in locked G3 V1.2.",
+  "note": "The original advance credit record authorized January 1, 2027 was reconciled to the approved G3 cinematic reel V1.2 on January 2, 2027; Facebook cover V1.0 and original source credits unchanged. Intended release 2027-01-10; no publication or scheduling confirmed. No Facebook post URL catalogued.",
   "year": "2027",
   "credits": [
     [
@@ -955,7 +961,7 @@ records.append({
       "Original project-created material",
       "",
       "",
-      "Original representative 3D geometry and illustrative motion show raised bank, core, surface, drainage and a simpler shallow section."
+      "Original representative 3D geometry is held for the core and shallow-bank scenes; a single simplified settling motion and a separate single drainage path illustrate possible construction principles. The final comparison is conceptual and is not a universal road-building specification."
     ]
   ]
 })
