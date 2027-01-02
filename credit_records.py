@@ -531,3 +531,103 @@ records.append({
   "sound": "The approved cinematic master is captions-only, with no narration or music and a silent audio track. Any additional platform soundtrack must be accounted for separately if selected.",
   "note": "Advance public credit record authorized December 31, 2026 and reconciled to the creator-approved G3 Cinematic Master V1.1 for the intended January 3, 2027 Facebook reel. This record does not announce or confirm the reel’s publication or scheduling. No social video URL has been catalogued."
 })
+
+records.append({
+  "year": "2027",
+  "id": "AR-0104-FB",
+  "platform": "Facebook",
+  "date": "2027-01-04",
+  "label": "Intended release · Credits available · reel not yet published",
+  "title": "The 12-Sided Roman Mystery We Still Can't Solve",
+  "summary": "Roman dodecahedra · archaeological evidence · unexplained function",
+  "search": "AR-0104-FB Roman dodecahedron dodecahedra bronze twelve holes Rome northwestern provinces Hunt Museum HCM 157 Tongeren Dalheim TimeTravelRome O'Mahony Okapi071 Natural Earth",
+  "intro": "Roman dodecahedra are surviving hollow, twelve-faced objects, often made of bronze, with circular openings of varying sizes and knobs at the vertices. Most known examples come from the northwestern Roman provinces. Proposed uses include measuring tools, candleholders and ritual objects; no surviving explanation establishes their function. The reel distinguishes archaeological evidence from hypotheses.",
+  "sources": [
+    [
+      "The Hunt Museum — Roman Empire: Dodecahedron",
+      "https://www.huntmuseum.com/stories/objects-in-focus/roman-empire-dodecahedron/",
+      "Museum discussion of the object's form and uncertain function."
+    ],
+    [
+      "English Heritage — Dodecahedron exhibition, Corbridge Roman Town",
+      "https://www.english-heritage.org.uk/visit/places/corbridge-roman-town-hadrians-wall/dodecahedron-exhibition/",
+      "Archaeological context and competing interpretations."
+    ],
+    [
+      "Guggenberger and Leach (2025), The Antiquaries Journal 105, 31–54",
+      "https://doi.org/10.1017/S000358152510036X",
+      "Research on the distribution and interpretation of Roman dodecahedra; proposed explanations are hypotheses, not established uses."
+    ],
+    [
+      "University of Nottingham — Norton Disney dodecahedron",
+      "https://www.nottingham.ac.uk/news/norton-disney-dodecahedron",
+      "Modern discovery and unresolved purpose."
+    ],
+    [
+      "Grand Curtius — Dodecahedron",
+      "https://www.grandcurtius.be/en/museums-collections/archaeology/dodecahedron",
+      "Museum evidence for the object type; this reference is not used as a reel or cover image."
+    ]
+  ],
+  "credits": [
+    [
+      "Bronze dodecahedron.jpg",
+      "Eamonn O’Mahony / The Hunt Museum",
+      "CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://commons.wikimedia.org/wiki/File:Bronze_dodecahedron.jpg",
+      "Scene 01 — native-source moving portrait crop and resize; original photograph unchanged."
+    ],
+    [
+      "Dodecahedron — HCM 157",
+      "The Hunt Museum",
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/",
+      "https://sketchfab.com/3d-models/dodecahedron-ed2916a7d53d4b80bc22e75fbf526979",
+      "Scenes 02, 03, 07 and Facebook cover — official 3D scan rendered at true camera angles. Display lighting, derived display atlas, uniform placement, animated camera motion and original gradient presentation; the underlying scan geometry and original texture are preserved. Cover uses a rendered still, resized and placed with title typography. No remeshing, texture repainting or fabricated archaeological features."
+    ],
+    [
+      "Archived GLB — Dodecahedron, HCM 157",
+      "The Hunt Museum",
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/",
+      "https://doi.org/10.5281/zenodo.10294538",
+      "Archived source model for the same authentic object; not a separate artifact."
+    ],
+    [
+      "Natural Earth geographic data",
+      "Natural Earth",
+      "Public domain",
+      "https://www.naturalearthdata.com/about/terms-of-use/",
+      "https://www.naturalearthdata.com/about/terms-of-use/",
+      "Scene 04 — original schematic using public-domain geographic data, with selected documented find locations shown approximately in modern geography. Marker emphasis is illustrative; no Roman historical boundaries are claimed."
+    ],
+    [
+      "Gallo-Roman Museum of Tongres (51233603951)",
+      "TimeTravelRome",
+      "CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0/",
+      "https://commons.wikimedia.org/wiki/File:Gallo-Roman_Museum_of_Tongres_%2851233603951%29.jpg",
+      "Scene 05 — photograph of the object type, with native-source moving portrait crop and resize; no artifact alteration or inferred function."
+    ],
+    [
+      "Gallo-Roman Museum of Tongres (51233603951) — original photo",
+      "TimeTravelRome",
+      "CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0/",
+      "https://flickr.com/photos/168399512@N02/51233603951",
+      "Original photograph source for the same licensed Scene 05 image."
+    ],
+    [
+      "Fragment de dodécaèdre romain de Dalheim.jpg",
+      "Okapi071",
+      "CC0 1.0",
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://commons.wikimedia.org/wiki/File:Fragment_de_dod%C3%A9ca%C3%A8dre_romain_de_Dalheim.jpg",
+      "Scene 06 — native-source moving portrait crop and resize; the fragment is not digitally completed."
+    ]
+  ],
+  "visual": "The seven-scene reel presents genuine object photographs, true camera-angle renders of the authenticated Hunt Museum scan, and an original geographic schematic. The cover presents a true scan-derived still of HCM 157. The display lighting and presentation are not claims about ancient appearance or material reflectance; no invented ancient scene, reconstructed function, or generated archaeological evidence is shown. Captions and cover text are presentation overlays. Rights remain with the respective creators.",
+  "sound": "Original generated instrumental music created for this reel using Sound. Gain normalization, gentle head/tail fades and AAC encoding applied. No pre-existing commercial recording was imported. Captions-only storytelling; no spoken narration.",
+  "note": "Advance public credit record authorized January 1, 2027 and reconciled against the approved G3 cinematic reel V1.0 and final Facebook cover V1.0 for the intended January 4, 2027 release. This record does not announce or confirm the reel’s publication or scheduling. No Facebook video URL has been catalogued."
+})
